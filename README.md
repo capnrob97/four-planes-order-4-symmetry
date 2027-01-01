@@ -126,23 +126,43 @@ Needs g++ with OpenMP and Python 3 with python-sat and numpy.
 
 ## Who did what
 
-Rob Foster directed the project and is responsible for it. Claude (Anthropic's
-Claude Code) chose the approach, proved the counting argument, wrote the main
-searches and checked the agents' work. The AI agents Clyde, Bonnie, Floyd and
-Bugsy wrote the separate programs named above.
+- **Rob Foster** directed the project and is responsible for it.
+- **Claude** (Anthropic's Claude Code):
+  - chose the approach and proved the counting argument;
+  - wrote the main searches: `quad.cpp`, `satgen.py`, `lift3.cpp`, `control3.cpp`,
+    `forms.py`, `mknorm.py`, `turnall.cpp`, `turnall2.cpp`, `sat2.py`, `sat2all.py`;
+  - checked the agents' work and put this release together.
+- **Clyde** (AI agent):
+  - wrote `plane2.cpp`, which lists every plane with a symmetry of order 7 or 5;
+  - wrote a separate search for order 3 with colors turned; it agreed on the part it reached.
+- **Bonnie** (AI agent):
+  - counted the planes with a symmetry of order 7 and of order 5 with her own programs;
+  - counted the inner 7 × 7 part for order 2 (one class).
+- **Floyd** (AI agent):
+  - wrote the checker `check.py`;
+  - listed all possible fourth planes for order 3 a second time (same checksum).
+- **Bugsy** (AI agent):
+  - listed the symmetries of the plane of order 4 (120,960, in 8 types);
+  - checked the counting argument;
+  - repeated the order 3 search with colors kept, with its own program, over all 52 forms.
 
 ## Earlier work
 
-Searched 1 Jan 2027 (OpenAlex, zbMATH, arXiv, Zenodo, Hexagon, GitHub, web):
-mosaics of projective planes, disjoint projective planes of order 4, mosaics with
-automorphisms. Krčadinac, "Small examples of mosaics of combinatorial designs"
-(Examples and Counterexamples 6, 2024; arXiv 2405.12672) finds a 13 × 13 mosaic of
-planes of order 3 with a symmetry of order 3 and says mosaics with parameters
-(21, 5, 1) might be possible; it reports no search for them. Ćustić, Krčadinac and
-Zhou (Electron. J. Combin. 22(2), 2015, P2.56) show that no tiling of a group of
-order 21 by difference sets exists; that is the case of a symmetry of order 21,
-which is also covered here (its powers have order 3 and 7). No search of
-symmetric 21 × 21 mosaics was found.
+- **Searched** 1 Jan 2027: OpenAlex, zbMATH, arXiv, Zenodo, Hexagon, GitHub and the
+  web, for mosaics of projective planes, disjoint projective planes of order 4, and
+  mosaics with automorphisms.
+- **Open problem:** Krčadinac, talk "On mosaics of projective planes", Bayreuth,
+  2 April 2025, calls the existence of four disjoint planes of order 4 open.
+- **Krčadinac**, "Small examples of mosaics of combinatorial designs", Examples and
+  Counterexamples 6 (2024), arXiv 2405.12672:
+  - finds a 13 × 13 mosaic of planes of order 3 with a symmetry of order 3;
+  - says mosaics with parameters (21, 5, 1) might be possible, but reports no search
+    for them.
+- **Ćustić, Krčadinac and Zhou**, Electron. J. Combin. 22(2) (2015), P2.56:
+  - no tiling of a group of order 21 by difference sets exists;
+  - this is the case of a symmetry of order 21, which is also covered here (its
+    powers have order 3 and 7).
+- **Not found:** any search of symmetric 21 × 21 mosaics.
 
 ## License
 
