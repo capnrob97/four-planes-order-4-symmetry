@@ -1,0 +1,22 @@
+[t=    0.0s] cfg p5 N=21 k=5 fam=4 ordS=5
+[t=    0.0s] candidates per cycle: 4 3625 3625 3625 3625
+[t=   52.6s] join depth 5/5 nodes=1048576 planesAll=859015 planesEmptyDiag=293696
+[t=  104.9s] join depth 5/5 nodes=2097152 planesAll=1718290 planesEmptyDiag=341056
+[t=  158.3s] join depth 5/5 nodes=3145728 planesAll=2577591 planesEmptyDiag=707840
+[t=  211.8s] join depth 5/5 nodes=4194304 planesAll=3436892 planesEmptyDiag=1134290
+[t=  264.4s] join depth 5/5 nodes=5242880 planesAll=4296012 planesEmptyDiag=1454792
+[t=  316.7s] join depth 5/5 nodes=6291456 planesAll=5155185 planesEmptyDiag=1626000
+[t=  370.0s] join depth 5/5 nodes=7340032 planesAll=6014486 planesEmptyDiag=1872112
+[t=  423.4s] join depth 5/5 nodes=8388608 planesAll=6873786 planesEmptyDiag=2268680
+[t=  476.2s] join depth 4/5 nodes=9437184 planesAll=7733010 planesEmptyDiag=2615926
+[t=  528.1s] join depth 4/5 nodes=10485760 planesAll=8592080 planesEmptyDiag=2924000
+[t=  580.3s] join depth 5/5 nodes=11534336 planesAll=9451380 planesEmptyDiag=3036540
+[t=  633.4s] join depth 5/5 nodes=12582912 planesAll=10310681 planesEmptyDiag=3403120
+[t=  686.5s] join depth 5/5 nodes=13631488 planesAll=11169982 planesEmptyDiag=3852192
+[t=  738.1s] join depth 5/5 nodes=14680064 planesAll=12029026 planesEmptyDiag=4141618
+[t=  789.9s] join depth 5/5 nodes=15728640 planesAll=12888275 planesEmptyDiag=4268412
+[t=  842.6s] join depth 5/5 nodes=16777216 planesAll=13747575 planesEmptyDiag=4644256
+[t=  895.4s] join depth 5/5 nodes=17825792 planesAll=14606876 planesEmptyDiag=5019980
+[t=  919.5s] STEP1 FINISHED planesAll=15000000 planesEmptyDiag=5192000 leavesChecked=15000000 nodes=18305505
+[t=  925.1s] STEP2 orbit covers built: planes=5192000 cellOrbits=89
+[t=  925.1s] STEP2 progress nodes=1 leaves=0 curDepth=0

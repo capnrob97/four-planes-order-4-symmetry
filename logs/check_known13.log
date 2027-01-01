@@ -1,0 +1,7 @@
+n = 13, colours = 1, 2, 3
+colour 1: PLANE
+colour 2: PLANE
+colour 3: PLANE
+zeros per row: 1
+zeros are exactly the main diagonal
+ALL OK

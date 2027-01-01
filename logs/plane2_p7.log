@@ -1,0 +1,5 @@
+[t=    0.0s] cfg p7 N=21 k=5 fam=4 ordS=7
+[t=    0.0s] candidates per cycle: 2058 2058 2058
+[t=    4.0s] STEP1 FINISHED planesAll=201684 planesEmptyDiag=90944 leavesChecked=201684 nodes=232555
+[t=    4.1s] STEP2 orbit covers built: planes=90944 cellOrbits=63
+[t=    4.1s] STEP2 progress nodes=1 leaves=0 curDepth=0
